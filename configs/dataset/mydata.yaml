@@ -1,0 +1,17 @@
+#path: configs\placement (1).csv
+#name: placement
+#target: placement   # replace with your column
+#type: classification          # or regression
+#test_size: 0.2
+#random_state: 42
+#stratify: True
+# stratify: False  # Uncomment if not stratifying
+
+
+path: configs\Housing.csv
+name: HousePrice
+target: price   # replace with your column
+type: regression          # or classification
+test_size: 0.2
+random_state: 42
+stratify: False

@@ -1,0 +1,4 @@
+defaults:
+  - dataset: cal_housing
+  - model: gradient_boosting
+  - train: default

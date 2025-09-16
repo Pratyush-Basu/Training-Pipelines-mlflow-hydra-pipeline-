@@ -1,0 +1,21 @@
+dataset:
+  path: configs\Housing.csv
+  name: HousePrice
+  target: price
+  type: regression
+  test_size: 0.2
+  random_state: 42
+  stratify: false
+model:
+  name: random_forest
+  params:
+    n_estimators: 500
+    max_depth: null
+    min_samples_split: 2
+    random_state: 42
+train:
+  epochs: 1
+  batch_size: 32
+  shuffle: true
+  search:
+    enabled: false

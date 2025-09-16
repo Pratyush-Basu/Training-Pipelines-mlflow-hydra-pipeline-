@@ -1,0 +1,7 @@
+epochs: 1                 # placeholder, mainly for ML consistency
+batch_size: 32            # placeholder
+shuffle: True
+search:
+  enabled: false           # no GridSearchCV
+  cv: 5                   # number of folds for cross-validation
+  scoring: accuracy       # use "r2" for regression

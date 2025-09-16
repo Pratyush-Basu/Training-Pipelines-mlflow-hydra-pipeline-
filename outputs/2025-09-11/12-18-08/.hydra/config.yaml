@@ -1,0 +1,19 @@
+dataset:
+  path: iris
+  task: classification
+  test_size: 0.2
+  random_state: 42
+  stratify: true
+model:
+  name: logistic_regression
+  params:
+    C: 1.0
+    solver: liblinear
+    max_iter: 100
+    random_state: 42
+train:
+  epochs: 1
+  batch_size: 8
+  shuffle: true
+  search:
+    enabled: false

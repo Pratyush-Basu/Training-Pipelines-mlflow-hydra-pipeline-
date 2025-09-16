@@ -1,0 +1,6 @@
+name: gradient_boosting
+params:
+  n_estimators: 500
+  learning_rate: 0.2
+  max_depth: 4
+  random_state: 42

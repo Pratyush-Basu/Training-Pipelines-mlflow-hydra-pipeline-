@@ -1,0 +1,65 @@
+dataset:
+  name: loan_approval
+  path: configs\loan_data.csv
+  target: loan_status
+  type: classification
+  test_size: 0.2
+  random_state: 42
+  stratify: true
+model:
+  name: logistic_regression
+  params:
+    C: 1.0
+    solver: liblinear
+    max_iter: 100
+train:
+  epochs: 1
+  batch_size: 32
+  shuffle: true
+  search:
+    enabled: true
+    cv: 5
+    scoring: accuracy
+    param_grid:
+      logistic_regression:
+        C:
+        - 0.01
+        - 0.1
+        - 1
+        - 10
+        solver:
+        - liblinear
+        - lbfgs
+        max_iter:
+        - 100
+        - 200
+      random_forest:
+        n_estimators:
+        - 100
+        - 200
+        - 500
+        max_depth:
+        - null
+        - 5
+        - 8
+        - 10
+        min_samples_split:
+        - 2
+        - 4
+        - 5
+      gradient_boosting:
+        n_estimators:
+        - 100
+        - 200
+        - 500
+        learning_rate:
+        - 0.01
+        - 0.1
+        - 0.2
+        - 0.3
+        - 0.5
+        max_depth:
+        - 3
+        - 5
+        - 7
+        - 10
